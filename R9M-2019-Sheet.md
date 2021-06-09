@@ -1,4 +1,3 @@
-# R9M Sheet
 ![](https://github.com/HugoLeBoennec/FRSKY_compatibility/blob/main/src/img/frsky-comp-sheet.png?raw=true)
 
 [R9M](https://www.frsky-rc.com/r9m-2019/) is native ACCST and ACCESS and is compatible with [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS)
