@@ -12,7 +12,7 @@
     - [FrSky R9M ACCESS (2019)](https://github.com/HugoLeBoennec/FRSKY_compatibility/wiki/R9M-2019-Sheet)
     - [FrSky R9M (2018)](https://github.com/HugoLeBoennec/FRSKY_compatibility/wiki/R9M-Sheet)
     - [FrSky R9M Lite](https://github.com/HugoLeBoennec/FRSKY_compatibility/wiki/R9M-Lite-Sheet)
-    - [FrSky R9M Lite Pro]()
+    - [FrSky R9M Lite Pro](https://github.com/HugoLeBoennec/FRSKY_compatibility/wiki/R9M-Lite-Pro-Sheet)
 
 - **2.4 GHz Hardware**:
     - **TARANIS SERIES**
