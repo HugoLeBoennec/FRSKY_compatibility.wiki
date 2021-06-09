@@ -5,7 +5,7 @@
 
 ## Support the community
 
- *Join us at*
+ *Participate by opening issues*
 
 ## Filter compatibility by [TX](https://github.com/HugoLeBoennec/FRSKY_access_compatibity/wiki)
 
