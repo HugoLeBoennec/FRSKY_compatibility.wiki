@@ -1,3 +1,6 @@
+[Banner](https://github.com/HugoLeBoennec/FRSKY_access_compatibity/raw/main/src/img/frsky-comp.png)
+
+
 # Welcome to FRSKY `compatibility` wiki!
 
 
@@ -5,7 +8,7 @@
 
 ## Support the community
 
- *Participate by opening issues*
+ *Participate by opening [issues](https://github.com/HugoLeBoennec/FRSKY_compatibility/issues)*
 
 ## Filter compatibility by [TX](https://github.com/HugoLeBoennec/FRSKY_access_compatibity/wiki)
 
