@@ -21,7 +21,7 @@ Current available [firmware](https://www.frsky-rc.com/r9m-2019/) (Allright to Fr
 | R9 MM-OTA | ✔️ | Waiting Result |  ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS)|
 | R9 Mini | ✔️ | Untested  | ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
 | R9 Mini-OTA | ✔️ | Untested  | ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
-| R9 Slim |  | Untested  | ACCST, ACCESS |
+| R9 Slim | ❓ | Untested  | ACCST, ACCESS |
 | R9 Slim+ | ✔️ | Untested  | ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
 | R9 Slim+ OTA | ✔️ | Untested  | ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
 | R9 STAB OTA | ❓ | Untested  | ACCST, ACCESS |
