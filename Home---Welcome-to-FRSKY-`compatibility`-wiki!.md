@@ -1,8 +1,4 @@
-[Banner](https://github.com/HugoLeBoennec/FRSKY_access_compatibity/raw/main/src/img/frsky-comp.png)
-
-
-# Welcome to FRSKY `compatibility` wiki!
-
+![Banner](https://github.com/HugoLeBoennec/FRSKY_access_compatibity/raw/main/src/img/frsky-comp.png)
 
 `FRSKY compatibility` is an **open-source** community drive list of firmware compatibility!
 
