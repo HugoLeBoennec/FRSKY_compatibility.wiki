@@ -17,7 +17,7 @@
 - **2.4 GHz Hardware**:
     - **TARANIS SERIES**
         - [Internal QX7 ACCESS]()
-        - [Internal QX7s ACCEES]()
+        - [Internal QX7s ACCESS]()
         - [Internal QX7 ACCST]()
         - [Internal QX7s ACCST]()
         - [Internal X9D Plus]()
