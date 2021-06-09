@@ -15,17 +15,17 @@ Current available [firmware](https://www.frsky-rc.com/r9m-2019/) (Allright to Fr
 
 | RX | Official support | Community approved | Protocole |
 |-|-|-|-|
-| R9 SX  | ✔️ | Untested |  |
+| R9 SX  | ✔️ | Untested | ACCESS |
 | R9 MX | ✔️ |  Rev0.2 : 1.3.2 EU-LBT ❌ Flex❌ FCC Untested|     ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
-| R9 STAB OTA | ❓ | Untested  |  |
-| R9 Slim+ OTA | ❓ | Untested  |  |
+| R9 MM |  | Untested  | ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
 | R9 MM-OTA | ✔️ | Waiting Result |  ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS)|
-| R9 Mini-OTA |  | Untested  |  |
-| R9 Slim |  | Untested  |  |
-| R9 MM |  | Untested  |  |
-| R9 MINI |  | Untested  |  |
-| R9 Slim+ |  | Untested  |  |
-| R9 |  | Untested  |  |
+| R9 Mini |  | Untested  | ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
+| R9 Mini-OTA |  | Untested  | ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
+| R9 Slim |  | Untested  | ACCST, ACCESS |
+| R9 Slim+ |  | Untested  | ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
+| R9 Slim+ OTA | ❓ | Untested  | ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
+| R9 STAB OTA | ❓ | Untested  | ACCST, ACCESS |
+| R9 |  | Untested  | ACCST, ACCESS |
 
 ## Know Issues
 
