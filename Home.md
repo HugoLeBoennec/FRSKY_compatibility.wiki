@@ -16,31 +16,31 @@
 
 - **2.4 GHz Hardware**:
     - **TARANIS SERIES**
-        - [Internal QX7 ACCESS]()
-        - [Internal QX7s ACCESS]()
-        - [Internal QX7 ACCST]()
-        - [Internal QX7s ACCST]()
-        - [Internal X9D Plus]()
-        - [Internal X9D Plus 2019]()
-        - [Internal X9D Plus SE]()
-        - [Internal X9D Plus SE 2019]()
-        - [Internal X9D Lite]()
-        - [Internal X9 Lite S]()
-        - [Internal X9E]()
-        - [Internal X-Lite]()
-        - [Internal X-Lite S]()
-        - [Internal X-Lite Pro]()
+        - [Internal QX7 ACCESS]() (soon)
+        - [Internal QX7s ACCESS]() (soon)
+        - [Internal QX7 ACCST]() (soon)
+        - [Internal QX7s ACCST]() (soon)
+        - [Internal X9D Plus]() (soon)
+        - [Internal X9D Plus 2019]() (soon)
+        - [Internal X9D Plus SE]() (soon)
+        - [Internal X9D Plus SE 2019]() (soon)
+        - [Internal X9D Lite]() (soon)
+        - [Internal X9 Lite S]() (soon)
+        - [Internal X9E]() (soon)
+        - [Internal X-Lite]() (soon)
+        - [Internal X-Lite S]() (soon)
+        - [Internal X-Lite Pro]() (soon)
    - **HORUS SERIES**
-       - [Internal Horus X10]()
-        - [Internal Horus X10 Express]()
-        - [Internal Horus X10S]()
-        - [Internal Horus X10S Express]()
-        - [Internal Horus X12S]()
-        - [Internal Horus X12S-ISRM]()
+       - [Internal Horus X10]() (soon)
+        - [Internal Horus X10 Express]() (soon)
+        - [Internal Horus X10S]() (soon)
+        - [Internal Horus X10S Express]() (soon)
+        - [Internal Horus X12S]() (soon)
+        - [Internal Horus X12S-ISRM]() (soon)
         - ACCESS Upgrade Horus X10 & X10S
    - **TANDEM SERIES**
-        - [Internal Tandem X20]()
-        - [Internal Tandem X20S]()
+        - [Internal Tandem X20]() (soon)
+        - [Internal Tandem X20S]() (soon)
     - **2.4GHZ MODULE**
         - XHT
         - XJT
