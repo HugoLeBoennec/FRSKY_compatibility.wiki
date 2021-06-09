@@ -10,8 +10,8 @@
 ## Filter compatibility by [TX](https://github.com/HugoLeBoennec/FRSKY_access_compatibity/wiki)
 
 - **900 MHz Hardware**:
-    - [FrSky R9M ACCESS (2019)]()
-    - [FrSky R9M (2018)]()
+    - [FrSky R9M ACCESS (2019)](https://github.com/HugoLeBoennec/FRSKY_compatibility/wiki/R9M-2019-Sheet)
+    - [FrSky R9M (2018)](https://github.com/HugoLeBoennec/FRSKY_compatibility/wiki/R9M-Sheet)
     - [FrSky R9M Lite]()
     - [FrSky R9M Lite Pro]()
 
