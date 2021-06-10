@@ -1,6 +1,6 @@
 ![](https://github.com/HugoLeBoennec/FRSKY_compatibility/blob/main/src/img/frsky-comp-sheet.png?raw=true)
 
-[R9M](https://www.frsky-rc.com/r9m-2019/) 2019 is native ACCST and ACCESS and is compatible with [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS)
+[R9M 2019](https://www.frsky-rc.com/r9m-2019/) is native ACCST and ACCESS and is compatible with [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS)
 
 Current available [firmware](https://www.frsky-rc.com/r9m-2019/) (Allright to FrSky Electronic Co., Ltd):
 
