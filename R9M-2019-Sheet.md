@@ -16,7 +16,7 @@ Current available [firmware](https://www.frsky-rc.com/r9m-2019/) (Allright to Fr
 | RX | Official support | Community approved | Protocole |
 |-|-|-|-|
 | R9 SX  | ✔️ | Untested | ACCESS |
-| R9 MX | ✔️ |  Rev0.2 : 1.3.2 EU-LBT ❌ Flex❌ FCC Untested|     ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
+| R9 MX | ✔️ |  Rev0.2 : `1.3.2` EU-LBT ❌ Flex❌ FCC Untested ELRS 1.0.0-RC8 ✔️|     ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
 | R9 MM | ✔️ | Untested  | ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
 | R9 MM-OTA | ✔️ | Waiting Result |  ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS)|
 | R9 Mini | ✔️ | Untested  | ACCST, ACCESS, [ELRS](https://github.com/ExpressLRS/ExpressLRS/wiki/Flashing-ExpressLRS) |
